@@ -10,6 +10,6 @@ The purpose of this is to allow for progression planning and to help identify un
 # Randomizing the Game
 Once the Catch Order has been determined, the game must be randomized.  The exact settings utilized will vary based on the rule set, but as a rule of thumb the settings defined in the Basic Rule Set will always be used.
 
-The randomizer of choice is the Universal Pokemon Randomizer ZX by Ajarmar, found here: https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases
+The randomizer of choice is the Universal Pokemon Randomizer ZX by Ajarmar, found [HERE](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases).
 
-If you are using a SpeedChoice ROM hack, please utilize the randomizer distributed with the SpeedChoice Emerald patch here: https://github.com/ProjectRevoTPP/pokeemerald-speedchoice/releases/tag/release
+If you are using a SpeedChoice ROM hack, please utilize the randomizer distributed with the SpeedChoice Emerald patch [HERE](https://github.com/ProjectRevoTPP/pokeemerald-speedchoice/releases/tag/release)
