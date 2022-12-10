@@ -80,6 +80,7 @@ The first two Pokemon in the Catch Order represent your starting Pokemon and you
 Once the Catch Order has been determined, the game must be randomized with some settings being required for this challenge.
 
 The randomizer of choice is the Universal Pokemon Randomizer ZX by Ajarmar, found here: https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases
+
 If you are using a SpeedChoice ROMhack, please utilize the randomizer distributed with the SpeedChoice Emerald patch here: https://github.com/ProjectRevoTPP/pokeemerald-speedchoice/releases/tag/release
 
 #### Required Randomizer Settings
