@@ -1,1 +1,1 @@
-Welcome to the Fixed-Order-Randomizer-Catch-Em-Call wiki!
+Welcome to the Fixed Order Randomizer Catch Em All wiki!
