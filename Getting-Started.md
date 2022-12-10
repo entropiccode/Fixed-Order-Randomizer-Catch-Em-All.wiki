@@ -5,6 +5,7 @@ The first two Pokemon in the Catch Order represent your starting Pokemon and you
 The purpose of this is to allow for progression planning and to help identify undesirable seeds early.
 
 The Catch Order can be a predetermined list (based on existing material such as the Pokedex or PokeRap) or created randomly.  
+
 Randomized Catch Orders can be generated [HERE](https://pco.bobchao87.com)
 
 # Randomizing the Game
