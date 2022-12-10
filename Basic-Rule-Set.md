@@ -8,52 +8,52 @@ There are 3 core objectives to this challenge:
 
 The specifics for challenge completion in each game are listed below:
 
-Red / Green / Blue / Yellow
+**Red / Green / Blue / Yellow**
 - Obtain all 151 Pokemon to complete the Pokedex.
 - Acquire the Diploma from the Game Freak Lead Developer in Celadon City.
 - Defeat the Elite 4 and Champion Rival.
 
-Gold / Silver / Crystal
+**Gold / Silver / Crystal**
 - Obtain all 251 Pokemon to complete the Pokedex.
 - Acquire the Diploma from the Game Freak Lead Developer in Celadon City.
 - Defeat Red in Mt. Silver.
 
-Ruby / Sapphire
+**Ruby / Sapphire**
 - Obtain all 386 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Lilycove City.
 - Defeat the Elite 4 and Champion Steven.
 
-Emerald
+**Emerald**
 - Obtain all 386 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Lilycove City.
 - Defeat Steven in Meteor Falls.
 
-Fire Red / Leaf Green
+**Fire Red / Leaf Green**
 - Obtain all 386 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Celadon City.
 - Defeat the Elite 4 and Champion Rival Rematches after completing the Sevii Island events.
 
-Diamond / Pearl
+**Diamond / Pearl**
 - Obtain all 493 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Valor Lakefront.
 - Defeat the Elite 4 and Champion Cynthia
 
-Platinum
+**Platinum**
 - Obtain all 493 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Valor Lakefront.
 - Defeat the Elite 4 Rematch and Champion Cynthia Rematch.
 
-Heart Gold / Soul Silver
+**Heart Gold / Soul Silver**
 - Obtain all 493 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Celadon City.
 - Defeat Red in Mt. Silver.
 
-Black / White
+**Black / White**
 - Obtain all 649 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Castelia City.
 - Defeat the Elite 4 Rematch and Champion Alder.
 
-Black 2 / White 2
+**Black 2 / White 2**
 - Obtain all 649 Pokemon to complete the National Pokedex.
 - Acquire both Certificates from the Game Freak Lead Developer in Castelia City.
 - Defeat the Elite 4 Rematch and Champion Iris Rematch.
