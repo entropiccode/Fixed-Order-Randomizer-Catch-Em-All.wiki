@@ -5,6 +5,7 @@ No changes or additions to the Basic Rule Set
 
 # Rules
 All rules present in the Basic Rule Set apply to this rule set as well, except where otherwise stated.
+
 ## Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
@@ -20,5 +21,15 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 - If BST is lower than your Starter Pokemon, it must not be more than 10% lower.
 - BST cannot exceed 599.
 - Must be a Pokemon with a defensive type advantage over your Starter.
-  > For example if your Starter is Steel Type, your Rival's Starter should be a Fire, Water, Electric or Steel type, as all 4 resist Steel type attacks.  If your Starter is 
+  > For example if your Starter is Steel Type, your Rival's Starter should be a Fire, Water, Electric or Steel type, as all 4 resist Steel type attacks.
+
+## Randomizer Settings
+### Static Pokemon
+- "Percentage Level Modifier" is enabled and set to 50, if available.
+### Trainer Pokemon / Foe Pokemon
+- "Better Movesets" is enabled if available.
+- "Force Fully Evolved at Level" is enabled and set to 50.
+- "Percentage Level Modifier" is enabled and set to 50.
+### Wild Pokemon
+- "Percentage Level Modifier" is enabled and set to 50, if available.
 
