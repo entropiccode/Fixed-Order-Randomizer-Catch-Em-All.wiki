@@ -112,11 +112,20 @@ If either of the two rules above are broken, the game must be immediately restar
     - The specific number of Pokemon available in each Generation is outlined in the Objectives section.
 
 ## Required Randomizer Settings
+### Pokemon Traits
 - “Change Impossible Evos” is enabled.
-- “Remove Time-Based Evolutions” is enabled.
+- “Remove Time-Based Evolutions” is enabled, if available.
+### Starters, Statics & Trades
 - The three starting pokemon must be set to the first three pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
 - Static Pokemon must be set to "Random (completely)".
 - In-Game Trades must be set to "Randomize both Requested & Given Pokemon".
+### Trainer Pokemon / Foe Pokemon
 - Trainer Pokemon must be set to "Random (even distribution)" if available or "Random" if not.
 - "Rival carries starter through game" must be enabled.
+### Wild Pokemon
 - Wild Pokemon must be set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
+- "Set Minimum Catch Rate" is enabled and set to 4.
+### TM/HMs & Tutors
+- "Full HM Compatibility" is enabled.
+### Misc Tweaks
+- "Give National Dex at Start" is enabled if available.
