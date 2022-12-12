@@ -37,7 +37,7 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 ### Wild Pokemon
 - "Percentage Level Modifier" is enabled and set to 50, if available.
 ### Misc. Tweaks
-#### Generation 1 through 4 Games
+#### Red/Green/Blue/Yellow/Gold/Silver/Crystal/Ruby/Sapphire/Emerald/FireRed/LeafGreen/Diamond/Pearl/Platinum/HeartGold/SoulSilver
 - "B/W Exp Patch" is enabled.
 #### Red/Green/Blue/Yellow
 - "Nerf X Accuracy" is enabled.
