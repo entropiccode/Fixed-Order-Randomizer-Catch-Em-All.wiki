@@ -1,51 +1,61 @@
 This rule set is intended to be the go to rule set for this challenge, building on the Basic Rule Set but adding additional challenge via game options, more Catch Order restrictions and more Randomizer settings to increase opposing trainer power relative to the player.
 
-# Objectives
-No changes or additions to the Basic Rule Set
-
-# Rules
-All rules present in the Basic Rule Set apply to this rule set as well, except where otherwise stated.
+# Gameplay Rules
 
 ## Game Options
 - Battle Style must be "Set".
 
-## Catch Order Rules
+# Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
-### Starter Pokemon Rules
+## Starter Pokemon Rules
 The following rules only apply to the first Pokemon in the Catch Order, your Starter Pokemon.
 - Base Stat Total (BST) cannot exceed 500.
 - No offensive base stat greater than or equal to 100.
   - Gen 1 offensive stats are Attack, Special, and Speed.
   - Gen 2 on-wards offensive stats are Attack, Special Attack, and Speed.
 
-### Rival Starter Pokemon Rules
+## Rival Starter Pokemon Rules
 The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
 - If BST is lower than your Starter Pokemon, it must not be more than 10% lower.
 - BST cannot exceed 599.
 - Must be a Pokemon that resists damage matching your Starter's type.
   - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
 
-## Randomizer Settings
+# Randomizer Settings
 Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
-### Starters, Statics & Trades
-#### Static Pokemon
+## Pokemon Traits
+### Pokemon Evolutions
+- “Change Impossible Evos” is enabled.
+- “Remove Time-Based Evolutions” is enabled.
+## Starters, Statics & Trades
+### Starter Pokemon
+- The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
+### Static Pokemon
+- Static Pokemon is set to "Random (completely)".
 - "Percentage Level Modifier" is enabled and set to 50.
-### Foe Pokemon
-#### Trainer Pokemon
+### In-Game Trades
+- In-Game Trades is set to "Randomize both Requested & Given Pokemon".
+- "Randomize IVs" is enabled.
+## Foe Pokemon
+### Trainer Pokemon
+- Trainer Pokemon is set to "Random (even distribution)".
 - "Better Movesets" is enabled.
+- "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
+- "Rival carries starter through game" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
-- "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
-### Wild Pokemon
+## Wild Pokemon
+- Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
+- "Set Minimum Catch Rate" is enabled and set to 4.
 - "Percentage Level Modifier" is enabled and set to 50.
-### Misc. Tweaks
+## TM/HMs & Tutors
+### TMs & HMs
+- "Full HM Compatibility" is enabled.
+## Misc. Tweaks
 These are game specific, so please refer to the sections corresponding to the game being played.
-#### Gen 1 (RG/B/Y)
 - "B/W Exp Patch" is enabled.
+- "Give National Dex at Start" is enabled.
 - "Nerf X Accuracy" is enabled.
-- ""Fix" Crit Rate" is enabled.
-#### Gen 2 (GS/C), Gen 3 (RS/E/FRLG), Gen 4 (DP/Pt/HGSS)
-- "B/W Exp Patch" is enabled.
-#### B2/W2
+- "Fix" Crit Rate" is enabled.
 - "Force Challenge Mode" is enabled.
