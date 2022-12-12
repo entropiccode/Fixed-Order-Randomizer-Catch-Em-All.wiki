@@ -7,7 +7,7 @@
   * [Optional Randomizer Settings][optionsettings]
 
 # Rule Sets
-* [Basic Rule Set][basicrules]
+* [Beginner Rule Set][basicrules]
 * [Standard Rule Set][standardrules]
   * [Random Standard Rule Set][randomstandard]
 
