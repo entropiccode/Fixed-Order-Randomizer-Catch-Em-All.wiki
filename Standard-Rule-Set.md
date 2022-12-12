@@ -1,4 +1,4 @@
-This rule set is intended to be the go to rule set for this challenge, building on the Basic Rule Set but adding additional challenge via game options, more Catch Order restrictions and more Randomizer settings to increase opposing trainer power relative to the player.
+This rule set is intended to be the go to rule set for this challenge.  Set Battle Mode is required, and restrictions to random Catch Orders ensure the starting Pokemon are not too strong.  Randomizer settings make opposing trainers stronger and ensure that important fights are suitably challenging.  The Gen 5 experience system is implemented to curb overleveling in the early phases when available Pokemon are limited.  There are no randomizations applied to individual Pokemon or the TMs available, so prior knowledge of the Generation being played is useful in making the best of the limited resources available to you early game.
 
 # Gameplay Rules
 
@@ -52,6 +52,7 @@ Not all settings are available for all games. If a listed setting is not availab
 ### TM/HMs & Tutors
 #### TMs & HMs
 - "Full HM Compatibility" is enabled.
+  > Failure to enable this can softlock progression depending on the randomization seed.
 ### Misc. Tweaks
 - "B/W Exp Patch" is enabled.
 - "Give National Dex at Start" is enabled.
