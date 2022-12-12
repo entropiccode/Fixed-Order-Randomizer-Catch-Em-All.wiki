@@ -22,8 +22,8 @@
 
 [challengebasics]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Challenge-Fundamentals
 [gettingstarted]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Getting-Started
-[creatingcatchorder]:
-[usingrandomizer]:
+[creatingcatchorder]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Creating-a-Random-Catch-Order
+[usingrandomizer]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Using-the-Randomizer
 [optionsettings]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Optional-Randomizer-Settings
 
 [basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Basic-Rule-Set
@@ -31,7 +31,7 @@
 [randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Random-Standard-Rule-Set
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
-[hardmode]:
-[profoak]:
-[nuzlocke]:
-[kaizo]:
+[hardmode]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Rule-Set
+[profoak]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Professor-Oak-Rule-Set
+[nuzlocke]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Perma-Death-Rule-Set-(Nuzlocke-like)
+[kaizo]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Kaizo-Rule-Set
