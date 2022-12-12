@@ -26,9 +26,9 @@
 [usingrandomizer]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Using-the-Randomizer
 [optionsettings]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Optional-Randomizer-Settings
 
-[basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Basic-Rule-Set
 [standardrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set
 [randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Random-Standard-Rule-Set
+[basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Beginner-Rule-Set
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
 [hardmode]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Rule-Set
