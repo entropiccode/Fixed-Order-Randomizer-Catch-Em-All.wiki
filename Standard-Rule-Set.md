@@ -38,11 +38,11 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 - "Percentage Level Modifier" is enabled and set to 50, if available.
 ### Misc. Tweaks
 These are game specific, so please refer to the sections corresponding to the game being played.
-#### Red / Green / Blue / Yellow
+#### Gen 1 (RG/B/Y)
 - "B/W Exp Patch" is enabled.
 - "Nerf X Accuracy" is enabled.
 - ""Fix" Crit Rate" is enabled.
-#### Gold / Silver / Crystal, Ruby / Sapphire / Emerald / FireRed / LeafGreen, Diamond / Pearl / Platinum / HeartGold / SoulSilver
+#### Gen 2 (GS/C), Gen 3 (RS/E/FRLG), Gen 4 (DP/Pt/HGSS)
 - "B/W Exp Patch" is enabled.
 #### Black 2/White 2
 - "Force Challenge Mode" is enabled.
