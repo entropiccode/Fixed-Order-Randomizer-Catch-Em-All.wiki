@@ -23,8 +23,14 @@ The following rules only apply to the first Pokemon in the Catch Order, your Sta
 The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
 - If BST is lower than your Starter Pokemon, it must not be more than 10% lower.
 - BST cannot exceed 599.
-- Must be a Pokemon with a defensive type advantage over your Starter.
-  > For example if your Starter is Steel Type, your Rival's Starter should be a Fire, Water, Electric or Steel type, as all 4 resist Steel type attacks.
+- Must be a Pokemon that resists damage matching your Starter's type.
+  - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
+  > For example if your Starter is Pelipper, a Water/Flying type, your opponent's starter would need to be a Water, Dragon, Electric or Steel type without a Fire, Ground, rock, Grass, Fighting or Bug dual type, as these types resist one of Pelipper's types while taking neutral damage from the other.  Perfect defensive typing against Pelipper would require your Rival to start with Lanturn.  Water/Electric type is the only dual-type appearing on Pokemon that resists both Water and Flying, and Lanturn is the only Pokemon with this dual-type in Gen 3 that meets the rules criteria as Chinchou's BST is too low compared to Pelipper's.
+
+
+Lanturn, as Water/Electric is the only dual type that appears on a Pokemon that resists both of Pelipper's types.
+
+Water/Electric, Water/Steel, Dragon/Electric or Dragon/Steel to be properly resistant to both of Pelipper's types.  This means your opponent's only starter option is Lanturn which could be restrictive in a random Catch Order.  As such, 
 
 ## Randomizer Settings
 ### Static Pokemon
