@@ -1,4 +1,6 @@
-This rule set is intended to be the go to rule set for this challenge.  Set Battle Mode is required, and restrictions to random Catch Orders ensure the starting Pokemon are not too strong.  Randomizer settings make opposing trainers stronger and ensure that important fights are suitably challenging.  The Gen 5 experience system is implemented to curb overleveling in the early phases when available Pokemon are limited.  There are no randomizations applied to individual Pokemon or the TMs available, so prior knowledge of the Generation being played is useful in making the best of the limited resources available to you early game.
+This rule set is intended to be the go to rule set for this challenge.  
+
+Set Battle Mode is required, and restrictions to random Catch Orders ensure the starting Pokemon are not too strong.  Randomizer settings make opposing trainers stronger and ensure that important fights are suitably challenging.  The Gen 5 experience system is implemented to curb overleveling in the early phases when available Pokemon are limited.  There are no randomizations applied to individual Pokemon or the TMs available, so prior knowledge of the Generation being played is useful in making the best of the limited resources available to you early game.
 
 # Gameplay Rules
 
