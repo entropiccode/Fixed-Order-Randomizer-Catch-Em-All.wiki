@@ -24,35 +24,35 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 
 # Randomizer Settings
 Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
-## Pokemon Traits
-### Pokemon Evolutions
+### Pokemon Traits
+#### Pokemon Evolutions
 - “Change Impossible Evos” is enabled.
 - “Remove Time-Based Evolutions” is enabled.
-## Starters, Statics & Trades
-### Starter Pokemon
+### Starters, Statics & Trades
+#### Starter Pokemon
 - The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
-### Static Pokemon
+#### Static Pokemon
 - Static Pokemon is set to "Random (completely)".
 - "Percentage Level Modifier" is enabled and set to 50.
-### In-Game Trades
+#### In-Game Trades
 - In-Game Trades is set to "Randomize both Requested & Given Pokemon".
 - "Randomize IVs" is enabled.
-## Foe Pokemon
-### Trainer Pokemon
+### Foe Pokemon
+#### Trainer Pokemon
 - Trainer Pokemon is set to "Random (even distribution)".
 - "Better Movesets" is enabled.
 - "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 - "Rival carries starter through game" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
-## Wild Pokemon
+### Wild Pokemon
 - Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
 - "Set Minimum Catch Rate" is enabled and set to 4.
 - "Percentage Level Modifier" is enabled and set to 50.
-## TM/HMs & Tutors
-### TMs & HMs
+### TM/HMs & Tutors
+#### TMs & HMs
 - "Full HM Compatibility" is enabled.
-## Misc. Tweaks
+### Misc. Tweaks
 - "B/W Exp Patch" is enabled.
 - "Give National Dex at Start" is enabled.
 - "Nerf X Accuracy" is enabled.
