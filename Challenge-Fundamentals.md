@@ -106,7 +106,7 @@ The base challenge only has three rules:
     - Duplicates of previously obtained Pokemon can be acquired freely.
 3. The Final Boss(es) must not be challenged until the Pokedex is complete.
 
-If either of the three rules above are broken, the game must be immediately restarted from the last save.  If a save is made following one of these rules being broken, the challenge is considered completely failed and must be started over entirely.
+If any of the three rules above are broken, the game must be immediately restarted from the last save.  If a save is made following one of these rules being broken, the challenge is considered completely failed and must be started over entirely.
 
 ## Catch Order Rules
 - Every Catch Order must contain each Pokemon that has a unique numbered entry in the given Generation's Pokedex.
