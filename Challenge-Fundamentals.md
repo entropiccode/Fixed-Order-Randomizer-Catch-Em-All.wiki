@@ -102,6 +102,7 @@ The specifics for challenge completion in each game are listed below:
 # Gameplay Rules
 The base challenge only has three rules:
 1. You must pick the first Pokemon in the Catch Order as your Starter.
+2. Battle Mode must be "Set".
 2. Unobtained Pokemon can only be acquired in the order outlined in the Catch Order.
     - Duplicates of previously obtained Pokemon can be acquired freely.
 3. The Final Boss(es) must not be challenged until the Pokedex is complete.
