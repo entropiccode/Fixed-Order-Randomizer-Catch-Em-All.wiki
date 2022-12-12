@@ -35,4 +35,7 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 - "Percentage Level Modifier" is enabled and set to 50.
 ### Wild Pokemon
 - "Percentage Level Modifier" is enabled and set to 50, if available.
-
+### Misc. Tweaks
+- "Nerf X Accuracy" is enabled, if available.
+- ""Fix" Crit Rate" is enabled, if available.
+- "Force Challenge Mode" is enabled, if available.
