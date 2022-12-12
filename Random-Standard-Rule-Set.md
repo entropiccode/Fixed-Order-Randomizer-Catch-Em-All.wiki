@@ -28,15 +28,17 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 
 ## Randomizer Settings
 Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
-### Pokemon Traits > Pokemon Abilities
+### Pokemon Traits
+#### Pokemon Abilities
 - Pokemon Abilities is set to "random"
 - "Combine Duplicate abilities" is enabled.
 - "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
-### Starters, Statics & Trades > Starter Pokemon
+### Starters, Statics & Trades
+#### Starter Pokemon
 - "Randomizer Starter Held Items" and "Ban Bad Items" are enabled, if available.
-### Starters, Statics & Trades > Static Pokemon
+#### Static Pokemon
 - "Percentage Level Modifier" is enabled and set to 50.
-### Starters, Statics & Trades > In-Game Trades
+#### In-Game Trades
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
 ### Trainer Pokemon / Foe Pokemon
