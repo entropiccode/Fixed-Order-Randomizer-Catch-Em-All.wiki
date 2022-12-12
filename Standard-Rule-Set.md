@@ -27,15 +27,18 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
   - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
 
 ## Randomizer Settings
-### Static Pokemon
-- "Percentage Level Modifier" is enabled and set to 50, if available.
-### Trainer Pokemon / Foe Pokemon
-- "Better Movesets" is enabled if available.
+Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
+### Starters, Statics & Trades
+#### Static Pokemon
+- "Percentage Level Modifier" is enabled and set to 50.
+### Foe Pokemon
+#### Trainer Pokemon
+- "Better Movesets" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
 - "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 ### Wild Pokemon
-- "Percentage Level Modifier" is enabled and set to 50, if available.
+- "Percentage Level Modifier" is enabled and set to 50.
 ### Misc. Tweaks
 These are game specific, so please refer to the sections corresponding to the game being played.
 #### Gen 1 (RG/B/Y)
