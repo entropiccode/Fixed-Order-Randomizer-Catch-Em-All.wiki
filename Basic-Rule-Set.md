@@ -1,4 +1,4 @@
-This is intended to be the most basic rule set for this challenge, on which all other rule sets are built.
+This is intended to be the most basic rule set for this challenge, on which all other rule sets are built.  Other Rule Sets inherit the Objectives and Rules defined here, unless otherwise stated within the given Rule Set itself.
 
 # Objectives
 There are 3 core objectives to this challenge:
@@ -99,7 +99,7 @@ The specifics for challenge completion in each game are listed below:
 
 </details>
 
-# Rules
+# Gameplay Rules
 The core challenge only has two rules:
 1. Unobtained Pokemon can only be acquired in the order outlined in the Catch Order.
     - Duplicates of previously obtained Pokemon can be acquired freely.
