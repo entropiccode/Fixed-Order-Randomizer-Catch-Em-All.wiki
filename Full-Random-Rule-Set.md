@@ -1,6 +1,6 @@
 This is the Standard Rule Set variant that incorporates more randomization than just Wild and Trainer Pokemon, but still retains enough unchanged that knowledge of a given generation is still useful.  
 
-The complete Standard Rule Set is included here so that it does not need to be referenced.
+The complete Random Standard Rule Set is included here.
 
 # Objectives
 No changes or additions to the Basic Rule Set
