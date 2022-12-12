@@ -33,7 +33,7 @@
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
 [hardmode]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Rule-Set
-[harddoubles]: 
+[harddoubles]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Doubles-Rule-Set
 [profoak]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Professor-Oak-Rule-Set
 [nuzlocke]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Perma-Death-Rule-Set-(Nuzlocke-like)
 [kaizo]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Kaizo-Rule-Set
