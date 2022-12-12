@@ -37,10 +37,12 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 ### Wild Pokemon
 - "Percentage Level Modifier" is enabled and set to 50, if available.
 ### Misc. Tweaks
-#### Red/Green/Blue/Yellow/Gold/Silver/Crystal/Ruby/Sapphire/Emerald/FireRed/LeafGreen/Diamond/Pearl/Platinum/HeartGold/SoulSilver
+These are game specific, so please refer to the sections corresponding to the game being played.
+#### Red / Green / Blue / Yellow
 - "B/W Exp Patch" is enabled.
-#### Red/Green/Blue/Yellow
 - "Nerf X Accuracy" is enabled.
 - ""Fix" Crit Rate" is enabled.
+#### Gold / Silver / Crystal / Ruby / Sapphire / Emerald / FireRed / LeafGreen / Diamond / Pearl / Platinum / HeartGold / SoulSilver
+- "B/W Exp Patch" is enabled.
 #### Black 2/White 2
 - "Force Challenge Mode" is enabled.
