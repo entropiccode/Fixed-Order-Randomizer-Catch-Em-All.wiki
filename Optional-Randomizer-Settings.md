@@ -6,10 +6,12 @@ The Randomizer contains many settings to change the game being played, and not a
 ### Static Pokemon
 - "**Fix Music**" -- This ensures that if a static encounter has special music, that music will play regardless of the Pokemon the encounter has been randomized into.  In Gen 4/5, if a Pokemon has special music assigned to it, that music will always play when battling that Pokemon, even in a wild encounter.
 ### In-Game Trades
-- "**Randomize Nicknames**" and "**Randomize OTs**" -- Both of these settings are cosmetic..  "Randomize Nicknames" will randomize the nickname given to the Pokemon traded to you, and "Randomize OTs" will randomize the Original Trainer name shown in the Pokemon Summary screen.
+- "**Randomize Nicknames**" -- Cosmetic setting.  Randomizes the nicknames of the Pokemon acquired from In-Game Trades.
+- "**Randomize OTs**" -- Cosmetic setting.  Randomizes the Original Trainer name shown in the Pokemon Summary screen of Pokemon acquired from In-Game Trades.
 
 # Foe Pokemon
-- "**Randomize Trainer Names**" and "**Randomize Trainer Class Names**" -- Both of these settings are cosmetic..  "Randomize Trainer Names" will randomize the individual names of all encountered Trainers (only Gym Leaders and Elite 4 in Gen 1), and "Randomize Trainer Class Names" will randomize the class names given to groups of trainers ("Youngster" could become "Misfit").
+- "**Randomize Trainer Names**" -- Cosmetic setting.  Randomizes the individual names of all encountered trainers (only Gym Leaders and Elite 4 have names in Gen 1).
+- "**Randomize Trainer Class Names**" -- Cosmetic setting.  Randomizes the class names given to groups of trainers ("Youngster" could become "Misfit").
 
 # Misc. Tweaks
 - "**Fastest Text**" -- This makes text appear with minimum delay, regardless of your chosen Text Speed.  This is basically Instant Text, and is a very nice quality of life improvement for those who have played the game before.
