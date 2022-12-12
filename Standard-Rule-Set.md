@@ -44,5 +44,5 @@ These are game specific, so please refer to the sections corresponding to the ga
 - ""Fix" Crit Rate" is enabled.
 #### Gen 2 (GS/C), Gen 3 (RS/E/FRLG), Gen 4 (DP/Pt/HGSS)
 - "B/W Exp Patch" is enabled.
-#### Black 2/White 2
+#### B2/W2
 - "Force Challenge Mode" is enabled.
