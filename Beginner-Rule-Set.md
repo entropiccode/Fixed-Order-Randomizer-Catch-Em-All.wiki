@@ -4,7 +4,7 @@ This is a very simplified version of the rule set, intended for those without a 
 - Battle Mode may be set to "Switch" or "Set".
 
 # Randomizer Settings
-> Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
+Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
 ## Pokemon Traits
 ### Pokemon Evolutions
 - “Change Impossible Evos” is enabled.
