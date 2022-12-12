@@ -1,4 +1,4 @@
-This rule set is intended to be the go to rule set for this challenge, building on the Basic Rule Set but adding additional challenge via game options, more Catch Order restrictions and more Randomizer settings to increase opposing trainer power relative to the player.
+This is the Standard Rule Set variant that incorporates Move Pool randomization
 
 # Objectives
 No changes or additions to the Basic Rule Set
