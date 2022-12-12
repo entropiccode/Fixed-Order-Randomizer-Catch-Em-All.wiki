@@ -19,9 +19,19 @@
 * Kaizo Rule Set[kaizo]
 
 [home]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki
+
+[challengebasics]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Challenge-Fundamentals
 [gettingstarted]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Getting-Started
+[creatingcatchorder]:
+[usingrandomizer]:
 [optionsettings]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Optional-Randomizer-Settings
+
 [basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Basic-Rule-Set
 [standardrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set
 [randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Random-Standard-Rule-Set
+
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
+[hardmode]:
+[profoak]:
+[nuzlocke]:
+[kaizo]:
