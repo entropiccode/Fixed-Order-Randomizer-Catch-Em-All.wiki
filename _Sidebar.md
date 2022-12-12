@@ -8,7 +8,7 @@
 
 # Rule Sets
 * [Standard Rule Set][standardrules]
-  * [Random Standard Rule Set][randomstandard]
+* [Random Standard Rule Set][randomstandard]
 * [Beginner Rule Set][basicrules]
 
 # Expert Rule Sets
