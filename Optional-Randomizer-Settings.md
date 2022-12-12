@@ -3,9 +3,9 @@ The Randomizer contains many settings to change the game being played, and not a
 > Note that not all of these options will be available in every generation.
 
 # Starters, Statics & Trades
-## Static Pokemon
+### Static Pokemon
 - "**Fix Music**" -- This ensures that if a static encounter has special music, that music will play regardless of the Pokemon the encounter has been randomized into.  In Gen 4/5, if a Pokemon has special music assigned to it, that music will always play when battling that Pokemon, even in a wild encounter.
-## In-Game Trades
+### In-Game Trades
 - "**Randomize Nicknames**" and "**Randomize OTs**" -- Both of these settings are cosmetic..  "Randomize Nicknames" will randomize the nickname given to the Pokemon traded to you, and "Randomize OTs" will randomize the Original Trainer name shown in the Pokemon Summary screen.
 
 # Foe Pokemon
