@@ -1,4 +1,4 @@
-This rule set is intended to be the go to rule set for this challenge, building on the Basic Rule Set.  More Catch Order restrictions, randomization options and game-play limitations are implemented in order to increase the difficulty.
+This rule set is intended to be the go to rule set for this challenge, building on the Basic Rule Set.  Battles are played in "Set" mode, meaning you cannot switch for free after eliminating an opposing trainer's Pokemon, and must consider your switches carefully.  More Catch Order restrictions are implemented to prevent early Pokemon from being too strong and to ensure your Rival has a Pokemon that can pose a serious threat without being over the top.  Additional Randomizer settings are enabled to make Trainers more challenging by increasing their levels, improving their move sets, and ensuring Important and Boss Trainers utilize logical Held Items on all of their Pokemon.  Trainer Pokemon will also always use fully evolved Pokemon after a certain level threshold to ensure their Pokemon are on par with yours as you get into the end game.  Wild Pokemon also have their levels increased to accommodate for the accelerated level curve created by higher level trainers, but can also pose a threat if you are not paying attention.  The Gen 5 experience system is enabled for games in Gens 1 through 4, making over leveling more difficult.  The X Accuracy exploit is fixed in Gen 1 to prevent cheese strats and Crit Rate is separated from Speed to bring faster Pokemon more in line.  Lastly, in Black 2/White 2, Challenge Mode is force enabled, further increasing Trainer Pokemon levels and improving their AI.
 
 # Objectives
 No changes or additions to the Basic Rule Set
@@ -33,9 +33,14 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 - "Better Movesets" is enabled if available.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
+- "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 ### Wild Pokemon
 - "Percentage Level Modifier" is enabled and set to 50, if available.
 ### Misc. Tweaks
-- "Nerf X Accuracy" is enabled, if available.
-- ""Fix" Crit Rate" is enabled, if available.
-- "Force Challenge Mode" is enabled, if available.
+#### Generation 1 through 4 Games
+- "B/W Exp Patch" is enabled.
+#### Red/Green/Blue/Yellow
+- "Nerf X Accuracy" is enabled.
+- ""Fix" Crit Rate" is enabled.
+#### Black 2/White 2
+- "Force Challenge Mode" is enabled.
