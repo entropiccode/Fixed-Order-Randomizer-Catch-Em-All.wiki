@@ -99,7 +99,7 @@ The specifics for challenge completion in each game are listed below:
 
 </details>
 
-# Rules
+# Gameplay Rules
 The base challenge only has three rules:
 1. You must pick the first Pokemon in the Catch Order as your Starter.
 2. Unobtained Pokemon can only be acquired in the order outlined in the Catch Order.
