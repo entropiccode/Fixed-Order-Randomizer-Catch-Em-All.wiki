@@ -20,6 +20,7 @@ Not all settings are available for all games. If a listed setting is not availab
 #### In-Game Trades
 - In-Game Trades is set to "Randomize both Requested & Given Pokemon".
 - "Randomize IVs" is enabled.
+- "Randomize Items" is enabled.
 ### Foe Pokemon
 #### Trainer Pokemon
 - Trainer Pokemon is set to "Random (even distribution)".
