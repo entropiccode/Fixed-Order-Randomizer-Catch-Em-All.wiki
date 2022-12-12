@@ -35,7 +35,7 @@ Not all settings are available for all games.  If a listed setting is not availa
 - "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
 ### Starters, Statics & Trades
 #### Starter Pokemon
-- "Randomizer Starter Held Items" and "Ban Bad Items" are enabled.
+- "Randomize Starter Held Items" and "Ban Bad Items" are enabled.
 #### Static Pokemon
 - "Percentage Level Modifier" is enabled and set to 50.
 #### In-Game Trades
@@ -52,7 +52,7 @@ Not all settings are available for all games.  If a listed setting is not availa
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### Wild Pokemon
-- "Randomizer Held Items" and "Ban Bad Items" are enabled.
+- "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### TM/HMs & Tutors
 #### TMs & HMs
