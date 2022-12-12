@@ -10,10 +10,10 @@
   * [Random Standard Rule Set][randomstandard]
 
 # Expert Rule Sets
-* Hard Mode Rule Set
 * Full Random Rule Set
-* Nuzlocke-like Rule Set
+* Hard Mode Rule Set
 * Professor Oak Rule Set
+* Permadeath Rule Set (Nuzlocke-like)
 * Kaizo Rule Set
 
 [gettingstarted]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Getting-Started
