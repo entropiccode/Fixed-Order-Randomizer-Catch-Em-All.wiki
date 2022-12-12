@@ -42,7 +42,7 @@ These are game specific, so please refer to the sections corresponding to the ga
 - "B/W Exp Patch" is enabled.
 - "Nerf X Accuracy" is enabled.
 - ""Fix" Crit Rate" is enabled.
-#### Gold / Silver / Crystal / Ruby / Sapphire / Emerald / FireRed / LeafGreen / Diamond / Pearl / Platinum / HeartGold / SoulSilver
+#### Gold / Silver / Crystal, Ruby / Sapphire / Emerald / FireRed / LeafGreen, Diamond / Pearl / Platinum / HeartGold / SoulSilver
 - "B/W Exp Patch" is enabled.
 #### Black 2/White 2
 - "Force Challenge Mode" is enabled.
