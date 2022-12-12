@@ -2,7 +2,7 @@
 * [Getting Started][gettingstarted]
 * Creating a Random Catch Order
 * Using the Randomizer
-  * Optional Randomizer Settings
+  * [Optional Randomizer Settings][optionsettings]
 
 # Rule Sets
 * [Basic Rule Set][basicrules]
@@ -16,5 +16,6 @@
 * Kaizo Rule Set
 
 [gettingstarted]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Getting-Started
+[optionsettings]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Optional-Randomizer-Settings
 [basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Basic-Rule-Set
 [standardrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set
