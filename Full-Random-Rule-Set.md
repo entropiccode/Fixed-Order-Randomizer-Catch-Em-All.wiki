@@ -2,8 +2,6 @@ This Rule Set further expands on the "Random Standard" rule set.  All possible r
 
 > Please note that any playthrough utilizing this rule set will likely feel unfair and unfun.
 
-The complete Random Standard Rule Set is included here.
-
 # Objectives
 No changes or additions to the Basic Rule Set
 
