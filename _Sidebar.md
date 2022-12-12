@@ -1,8 +1,9 @@
 * [Home][home]
 # Overview
+* Challenge Fundamentals[challengebasics]
 * [Getting Started][gettingstarted]
-* Creating a Random Catch Order
-* Using the Randomizer
+* Creating a Random Catch Order[creatingcatchorder]
+* Using the Randomizer[usingrandomizer]
   * [Optional Randomizer Settings][optionsettings]
 
 # Rule Sets
@@ -12,10 +13,10 @@
 
 # Expert Rule Sets
 * [Full Random Rule Set][fullrandom]
-* Hard Mode Rule Set
-* Professor Oak Rule Set
-* Permadeath Rule Set (Nuzlocke-like)
-* Kaizo Rule Set
+* Hard Mode Rule Set[hardmode]
+* Professor Oak Rule Set[profoak]
+* Permadeath Rule Set (Nuzlocke-like)[nuzlocke]
+* Kaizo Rule Set[kaizo]
 
 [home]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki
 [gettingstarted]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Getting-Started
