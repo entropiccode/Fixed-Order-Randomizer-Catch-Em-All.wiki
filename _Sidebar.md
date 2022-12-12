@@ -2,7 +2,7 @@
 * [Getting Started][gettingstarted]
 * Creating a Random Catch Order
 * Using the Randomizer
-* Optional Randomizer Settings
+  * Optional Randomizer Settings
 
 # Rule Sets
 * [Basic Rule Set][basicrules]
