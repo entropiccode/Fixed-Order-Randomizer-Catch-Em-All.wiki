@@ -10,6 +10,7 @@
   * [Random Standard Rule Set][randomstandard]
 
 # Expert Rule Sets
+* Hard Mode Rule Set
 * Full Random Rule Set
 * Nuzlocke-like Rule Set
 * Professor Oak Rule Set
