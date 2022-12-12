@@ -6,6 +6,9 @@ No changes or additions to the Basic Rule Set
 # Rules
 All rules present in the Basic Rule Set apply to this rule set as well, except where otherwise stated.
 
+## Game Options
+- Battle Style must be "Set".
+
 ## Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
@@ -14,7 +17,7 @@ The following rules only apply to the first Pokemon in the Catch Order, your Sta
 - Base Stat Total (BST) cannot exceed 500.
 - No offensive base stat greater than or equal to 100.
   - Gen 1 offensive stats are Attack, Special, and Speed.
-  - Gen 2 onwards offensive stats are Attack, Special Attack, and Speed.
+  - Gen 2 on-wards offensive stats are Attack, Special Attack, and Speed.
 
 ### Rival Starter Pokemon Rules
 The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
