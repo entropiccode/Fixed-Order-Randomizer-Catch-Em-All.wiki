@@ -53,7 +53,6 @@ Not all settings are available for all games. If a listed setting is not availab
 ### TMs & HMs
 - "Full HM Compatibility" is enabled.
 ## Misc. Tweaks
-These are game specific, so please refer to the sections corresponding to the game being played.
 - "B/W Exp Patch" is enabled.
 - "Give National Dex at Start" is enabled.
 - "Nerf X Accuracy" is enabled.
