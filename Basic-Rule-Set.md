@@ -100,12 +100,13 @@ The specifics for challenge completion in each game are listed below:
 </details>
 
 # Gameplay Rules
-The core challenge only has two rules:
-1. Unobtained Pokemon can only be acquired in the order outlined in the Catch Order.
+The core challenge only has three rules:
+1. You must pick the first Pokemon in the Catch Order as your Starter.
+2. Unobtained Pokemon can only be acquired in the order outlined in the Catch Order.
     - Duplicates of previously obtained Pokemon can be acquired freely.
-2. The Final Boss(es) must not be challenged until the Pokedex is complete.
+3. The Final Boss(es) must not be challenged until the Pokedex is complete.
 
-If either of the two rules above are broken, the game must be immediately restarted from the last save.  If a save is made following one of these rules being broken, the challenge is considered completely failed and must be started over entirely.
+If either of the three rules above are broken, the game must be immediately restarted from the last save.  If a save is made following one of these rules being broken, the challenge is considered completely failed and must be started over entirely.
 
 ## Catch Order Rules
 - Every Catch Order must contain each Pokemon that has a unique numbered entry in the given Generation's Pokedex.
