@@ -16,7 +16,7 @@ The Randomizer contains many settings to change the game being played, and not a
 # Misc. Tweaks
 - "**Fastest Text**" -- This makes text appear with minimum delay, regardless of your chosen Text Speed.  This is basically Instant Text, and is a very nice quality of life improvement for those who have played the game before.
 - "**Running Shoes Indoors**" -- If a game features Running Shoes, this setting will allow you to run inside of buildings where it otherwise might not be possible.
-- "**Lower Case Pokemon Names**" -- A cosmetic setting, this turns all Pokemon names into Camel Case.  "VENUSAUR" becomes "Venusaur", for example.
-- "**Randomize Catching Tutorial**" -- A mostly cosmetic setting, this randomizes the catching tutorial in each game.  In some games, this can shorten the catching tutorial as this adds the possibility of either Pokemon being knocked out, ending the catching tutorial early.
+- "**Lower Case Pokemon Names**" -- Cosmetic setting. Turns all Pokemon names into Camel Case.  "VENUSAUR" becomes "Venusaur", for example.
+- "**Randomize Catching Tutorial**" -- Cosmetic setting (mostly). Randomizes the catching tutorial in each game.  In some games, this can shorten the catching tutorial as this adds the possibility of either Pokemon being knocked out, ending the catching tutorial early.
 - "**Run Without Running Shoes**" -- In games that feature the Running Shoes, this allows you to run before being given Running Shoes.
 - "**Faster HP and EXP Bars**" -- An option for Generation 4 games that increases the speed at which HP and EXP bars update.  Mostly fixes the long wait time when dealing large amounts of damage to Pokemon with lots of HP.
