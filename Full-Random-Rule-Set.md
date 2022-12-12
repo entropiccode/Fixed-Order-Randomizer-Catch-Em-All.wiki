@@ -1,4 +1,6 @@
-This is the Standard Rule Set variant that incorporates more randomization than just Wild and Trainer Pokemon, but still retains enough unchanged that knowledge of a given generation is still useful.  
+This Rule Set further expands on the "Random Standard" rule set.  All possible randomizations are enabled here rendering all prior knowledge of the game obsolete.
+
+> Please note that any playthrough utilizing this rule set will likely feel unfair and unfun.
 
 The complete Random Standard Rule Set is included here.
 
@@ -12,60 +14,60 @@ All rules present in the Basic Rule Set apply to this rule set as well, except w
 - Battle Style must be "Set".
 
 ## Catch Order Rules
-- No Legendary Pokemon within the first 10 places.
-
-### Starter Pokemon Rules
-The following rules only apply to the first Pokemon in the Catch Order, your Starter Pokemon.
-- Base Stat Total (BST) cannot exceed 500.
-- No offensive base stat greater than or equal to 100.
-  - Gen 1 offensive stats are Attack, Special, and Speed.
-  - Gen 2 on-wards offensive stats are Attack, Special Attack, and Speed.
-
-### Rival Starter Pokemon Rules
-The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
-- If BST is lower than your Starter Pokemon, it must not be more than 10% lower.
-- BST cannot exceed 599.
-- Must be a Pokemon that resists damage matching your Starter's type.
-  - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
+- No changes or additions to the Basic Rule Set.
+  > Given the scope of randomization, the Catch Order rules outlined in the Standard and Random Standard Rule Sets do not apply.
 
 ## Randomizer Settings
 Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
 ### Pokemon Traits
+#### Pokemon Base Statistics
+- Pokemon Base Statistics are set to "Random".
+- "Standardize EXP Curves to:" is enabled and set to "Medium Fast" and "All Pokemon".
+#### Pokemon Types
+- Pokemon Types are set to "Random (completely)".
 #### Pokemon Abilities
-- Pokemon Abilities is set to "random"
+- Pokemon Abilities are set to "random"
 - "Combine Duplicate abilities" is enabled.
 - "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
+#### Pokemon Evolutions
+- Pokemon Evolutions are set to "Random".
+- "Force Change" is enabled.
+- "Allow Alternate Formes" is enabled.
 ### Starters, Statics & Trades
 #### Starter Pokemon
-- "Randomizer Starter Held Items" and "Ban Bad Items" are enabled.
+- "Randomize Starter Held Items" and "Ban Bad Items" are enabled.
 #### Static Pokemon
+- "Allow Alternate Formes" is enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 #### In-Game Trades
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
 ### Moves & Movesets
+#### Move Data
+- "Randomize Move Power" is enabled.
+- "Randomize Move Accuracy" is enabled.
+- "Randomize Move PP" is enabled.
+- "Randomize Move Types" is enabled.
+- "Randomize Move Category" is enabled.
 #### Pokemon Movesets
 - Pokemon Movesets is set to "Random (completely)".
 - "Guaranteed Level 1 Moves" is set to 4.
 ### Foe Pokemon
 #### Trainer Pokemon
-- "Better Movesets" is enabled if available.
 - "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
+- "Allow Alternate Formes" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
+- "Pokemon League Has Unique Pokemon" is enabled and set to 2.
 ### Wild Pokemon
-- "Randomizer Held Items" and "Ban Bad Items" are enabled.
+- "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### TM/HMs & Tutors
 #### TMs & HMs
 - TM/HM Moves are set to "Random".
-- "Keep Field Move TMs" is enabled.
-- "Force % of Good Damaging Moves" is enabled and set to 20.
 - TM/HM Compatibility is set to "Full Compatibility".
 #### Move Tutors
 - Move Tutor Moves are set to "Random".
-- "Keep Field Move Tutors" is enabled.
-- "Force % of Good Damaging Moves" is enabled and set to 20.
 - Move Tutor Compatibility is set to "Full Compatibility".
 ### Items
 #### Field Items
