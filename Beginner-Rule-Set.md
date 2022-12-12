@@ -1,4 +1,6 @@
-This is a very simplified version of the rule set, intended for those without a lot of experience in Pokemon games, or who want a very laid back, more catch-focused experience.
+This is a very simplified version of the rule set, intended for those without a lot of experience in Pokemon games or who want a very laid back, more catch-focused experience.  
+
+This rule set is very minimal, featuring no restrictions to Battle Mode or random Catch Orders.  The randomizer settings used focus on randomization of Pokemon and Items, with none of the difficulty increasing settings used in other Rule Sets.  TMs are also randomized.
 
 # Gameplay Rules
 - Battle Mode may be set to "Switch" or "Set".
@@ -26,7 +28,29 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Set Minimum Catch Rate" is enabled and set to 4.
 ### TM/HMs & Tutors
 #### TMs & HMs
+- TM/HM Moves are set to "Random".
+- "Keep Field Move TMs" is enabled.
+- "Force % of Good Damaging Moves" is enabled and set to 20.
+- TM/HM Compatibility is set to "Full Compatibility".
 - "Full HM Compatibility" is enabled.
   > Failure to enable this can softlock progression depending on the randomization seed.
+#### Move Tutors
+- Move Tutor Moves are set to "Random".
+- "Keep Field Move Tutors" is enabled.
+- "Force % of Good Damaging Moves" is enabled and set to 20.
+- Move Tutor Compatibility is set to "Full Compatibility".
+### Items
+#### Field Items
+- Field Items are set to "Random (even distribution)".
+- "Ban Bad Items" is enabled.
+#### Special Shops
+- Special Shops are set to "Random".
+- "Ban Bad Items" is enabled.
+- "Ban Regular Shop Items" is enabled.
+- "Guarantee Evolution Items" is enabled.
+- "Guarantee X Items" is enabled.
+#### Pickup Items
+- Pickup Items is set to "Random".
+- "Ban Bad Items" is enabled.
 ### Misc Tweaks
 - "Give National Dex at Start" is enabled.
