@@ -1,4 +1,4 @@
-This is the Standard Rule Set variant that incorporates Move Pool randomization
+This is the Standard Rule Set variant that incorporates more randomization than just Wild and Trainer Pokemon, but still retains enough unchanged that knowledge of a given generation is still useful.  The complete Standard Rule Set is replicated here so that it does not need to be referenced.
 
 # Objectives
 No changes or additions to the Basic Rule Set
@@ -27,8 +27,18 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
   - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
 
 ## Randomizer Settings
-### Static Pokemon
-- "Percentage Level Modifier" is enabled and set to 50, if available.
+Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
+### Pokemon Traits => Pokemon Abilities
+- Pokemon Abilities is set to "random"
+- "Combine Duplicate abilities" is enabled.
+- "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
+### Starters, Statics & Trades => Starter Pokemon
+- "Randomizer Starter Held Items" and "Ban Bad Items" are enabled, if available.
+### Starters, Statics & Trades => Static Pokemon
+- "Percentage Level Modifier" is enabled and set to 50.
+### Starters, Statics & Trades => In-Game Trades
+- "Randomize IVs" is enabled.
+- "Randomize Items" is enabled.
 ### Trainer Pokemon / Foe Pokemon
 - "Better Movesets" is enabled if available.
 - "Force Fully Evolved at Level" is enabled and set to 50.
