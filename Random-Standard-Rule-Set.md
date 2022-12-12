@@ -35,19 +35,49 @@ Not all settings are available for all games.  If a listed setting is not availa
 - "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
 ### Starters, Statics & Trades
 #### Starter Pokemon
-- "Randomizer Starter Held Items" and "Ban Bad Items" are enabled, if available.
+- "Randomizer Starter Held Items" and "Ban Bad Items" are enabled.
 #### Static Pokemon
 - "Percentage Level Modifier" is enabled and set to 50.
 #### In-Game Trades
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
-### Trainer Pokemon / Foe Pokemon
+### Moves & Movesets
+#### Pokemon Movesets
+- Pokemon Movesets is set to "Random (completely)".
+- "Guaranteed Level 1 Moves" is set to 4.
+### Foe Pokemon
+#### Trainer Pokemon
 - "Better Movesets" is enabled if available.
+- "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
-- "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 ### Wild Pokemon
-- "Percentage Level Modifier" is enabled and set to 50, if available.
+- "Randomizer Held Items" and "Ban Bad Items" are enabled.
+- "Percentage Level Modifier" is enabled and set to 50.
+### TM/HMs & Tutors
+#### TMs & HMs
+- TM/HM Moves are set to "Random".
+- "Keep Field Move TMs" is enabled.
+- "Force % of Good Damaging Moves" is enabled and set to 20.
+- TM/HM Compatibility is set to "Full Compatibility".
+#### Move Tutors
+- Move Tutor Moves are set to "Random".
+- "Keep Field Move Tutors" is enabled.
+- "Force % of Good Damaging Moves" is enabled and set to 20.
+- Move Tutor Compatibility is set to "Full Compatibility".
+### Items
+#### Field Items
+- Field Items are set to "Random (even distribution)".
+- "Ban Bad Items" is enabled.
+#### Special Shops
+- Special Shops are set to "Random".
+- "Ban Bad Items" is enabled.
+- "Ban Regular Shop Items" is enabled.
+- "Guarantee Evolution Items" is enabled.
+- "Guarantee X Items" is enabled.
+#### Pickup Items
+- Pickup Items is set to "Random".
+- "Ban Bad Items" is enabled.
 ### Misc. Tweaks
 These are game specific, so please refer to the sections corresponding to the game being played.
 #### Gen 1 (RG/B/Y)
