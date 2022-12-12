@@ -8,7 +8,7 @@ Not all settings are available for all games. If a listed setting is not availab
 ## Pokemon Traits
 ### Pokemon Evolutions
 - “Change Impossible Evos” is enabled.
-- “Remove Time-Based Evolutions” is enabled, if available.
+- “Remove Time-Based Evolutions” is enabled.
 ## Starters, Statics & Trades
 ### Starter Pokemon
 - The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
