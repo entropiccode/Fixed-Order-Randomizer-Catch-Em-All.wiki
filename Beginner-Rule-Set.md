@@ -27,5 +27,6 @@ Not all settings are available for all games. If a listed setting is not availab
 ### TM/HMs & Tutors
 #### TMs & HMs
 - "Full HM Compatibility" is enabled.
+  > Failure to enable this can softlock progression depending on the randomization seed.
 ### Misc Tweaks
 - "Give National Dex at Start" is enabled.
