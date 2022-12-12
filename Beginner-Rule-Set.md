@@ -1,6 +1,6 @@
 This is a very simplified version of the rule set, intended for those without a lot of experience in Pokemon games or who want a very laid back, more catch-focused experience.  
 
-This rule set is very minimal, featuring no restrictions to Battle Mode or random Catch Orders.  The randomizer settings used focus on randomization of Pokemon and Items, with none of the difficulty increasing settings used in other Rule Sets.  TMs are also randomized.
+The Battle Mode restriction is lifted in this Rule Set, and the randomizer settings used focus on randomization of Pokemon and Items, with none of the difficulty increasing settings used in other Rule Sets.  Given that difficulty is not a concern in this rule set, TMs are randomized to provide further variety between runs.
 
 # Gameplay Rules
 - Battle Mode may be set to "Switch" or "Set".
@@ -14,6 +14,7 @@ Not all settings are available for all games. If a listed setting is not availab
 ### Starters, Statics & Trades
 #### Starter Pokemon
 - The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
+- "Randomize Starter Held Items" and "Ban Bad Items" are enabled.
 #### Static Pokemon
 - Static Pokemon is set to "Random (completely)".
 #### In-Game Trades
@@ -25,6 +26,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Rival carries starter through game" is enabled.
 ### Wild Pokemon
 - Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
+- "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Set Minimum Catch Rate" is enabled and set to 4.
 ### TM/HMs & Tutors
 #### TMs & HMs
