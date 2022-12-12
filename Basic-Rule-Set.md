@@ -116,14 +116,14 @@ If either of the two rules above are broken, the game must be immediately restar
 - “Change Impossible Evos” is enabled.
 - “Remove Time-Based Evolutions” is enabled, if available.
 ### Starters, Statics & Trades
-- The three starting pokemon must be set to the first three pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
-- Static Pokemon must be set to "Random (completely)".
-- In-Game Trades must be set to "Randomize both Requested & Given Pokemon".
+- The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
+- Static Pokemon is set to "Random (completely)".
+- In-Game Trades is set to "Randomize both Requested & Given Pokemon".
 ### Trainer Pokemon / Foe Pokemon
-- Trainer Pokemon must be set to "Random (even distribution)" if available or "Random" if not.
-- "Rival carries starter through game" must be enabled.
+- Trainer Pokemon is set to "Random (even distribution)" if available or "Random" if not.
+- "Rival carries starter through game" is enabled.
 ### Wild Pokemon
-- Wild Pokemon must be set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
+- Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
 - "Set Minimum Catch Rate" is enabled and set to 4.
 ### TM/HMs & Tutors
 - "Full HM Compatibility" is enabled.
