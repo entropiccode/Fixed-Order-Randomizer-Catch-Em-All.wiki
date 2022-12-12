@@ -28,4 +28,4 @@ Not all settings are available for all games. If a listed setting is not availab
 ### TMs & HMs
 - "Full HM Compatibility" is enabled.
 ## Misc Tweaks
-- "Give National Dex at Start" is enabled if available.
+- "Give National Dex at Start" is enabled.
