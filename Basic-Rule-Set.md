@@ -113,6 +113,7 @@ If either of the three rules above are broken, the game must be immediately rest
     - The specific number of Pokemon available in each Generation is outlined in the Objectives section.
 
 ## Required Randomizer Settings
+Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
 ### Pokemon Traits
 - “Change Impossible Evos” is enabled.
 - “Remove Time-Based Evolutions” is enabled, if available.
