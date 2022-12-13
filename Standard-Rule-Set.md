@@ -42,6 +42,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Better Movesets" is enabled.
 - "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
 - "Rival carries starter through game" is enabled.
+- "Allow Alternate Formes" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### Wild Pokemon
@@ -49,6 +50,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Set Minimum Catch Rate" is enabled and set to 3.
 - "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
+- "Allow Alternate Formes" is enabled.
 ### TM/HMs & Tutors
 #### TMs & HMs
 - TM/HM Moves are set to "Random".
