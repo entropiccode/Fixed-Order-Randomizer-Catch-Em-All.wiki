@@ -1,6 +1,8 @@
-This is ruleset is intended to be significantly more challenging than the Standard Rule Set without adding any permadeath rules.
+This is the same rule set as Hard Mode, with the added twist that all trainer battles are forced double battles.
 
-Random Catch Order restrictions are tightened, requiring all Legendary pokemon be moved to the end of the Catch Order and further restricting how strong your Starter can be.  Randomizer rules are updated to give all trainers 6 Pokemon and ensure that all of them use held items appropriately.  The Minimum Catch Rate of wild Pokemon is lowered making Pokemon harder to catch compared to Standard Rule Sets.  TMs and Move Tutors no longer have guaranteed compatibility following randomization, nor are a set number of good damaging moves guaranteed, further restricting the options available.  Item Randomization is tweaked to add "bad" items back to the randomization pool, making better items rarer across the board.
+**This Rule Set is not compatible with Gen 1 and Gen 2 games as they do not have double battles.**
+
+> This can cause some issues in Gen 3 prior to acquiring a second Pokemon as it will spawn a duplicate of your Pokemon.  Entering the Pokemon Menu while this duplicate is on the field will softlock your game.
 
 # Objectives
 The "Final Boss" objectives have been modified or completely changed in select games.  The original objective and new objectives are listed below.
@@ -59,6 +61,7 @@ Not all settings are available for all games. If a listed setting is not availab
 ### Foe Pokemon
 #### Trainer Pokemon
 - Trainer Pokemon is set to "Random (even distribution)".
+- "Double Battle Mode" is enabled.
 - "Better Movesets" is enabled.
 - Under "Additional Pokemon for...", "Boss Trainers", "Important Trainers", and "Regular Trainers" are enabled and set to 5.
 - Under "Add Held Items to...", "Boss Trainers", "Important Trainers", "Regular Trainers", and "Sensible Items" are checked.
