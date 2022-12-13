@@ -64,7 +64,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - Under "Add Held Items to...", "Boss Trainers", "Important Trainers", "Regular Trainers", and "Sensible Items" are checked.
 - "Rival carries starter through game" is enabled.
 - "Allow Alternate Formes" is enabled.
-- "Force Fully Evolved at Level" is enabled and set to 50.
+- "Force Fully Evolved at Level" is enabled and set to 40.
 - "Percentage Level Modifier" is enabled and set to 50.
 - "Pokemon League Has Unique Pokemon" is enabled and set to 2.
 ### Wild Pokemon
