@@ -52,7 +52,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Percentage Level Modifier" is enabled and set to 50.
 ### Wild Pokemon
 - Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
-- "Set Minimum Catch Rate" is enabled and set to 4.
+- "Set Minimum Catch Rate" is enabled and set to 3.
 - "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### TM/HMs & Tutors
