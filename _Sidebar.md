@@ -8,7 +8,7 @@
 
 # Rule Sets
 * [Standard Rule Set][standardrules]
-* [Random Standard Rule Set][randomstandard]
+  * [Standard Rule Set + Moveset/Ability Rando][randomstandard]
 * [Beginner Rule Set][basicrules]
 
 # Expert Rule Sets
@@ -28,7 +28,7 @@
 [optionsettings]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Optional-Randomizer-Settings
 
 [standardrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set
-[randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Random-Standard-Rule-Set
+[randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set---Moveset-Ability-Rando
 [basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Beginner-Rule-Set
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
