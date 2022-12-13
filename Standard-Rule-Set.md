@@ -2,7 +2,7 @@ This rule set is intended to be the go to rule set for this challenge.
 
 Restrictions to random Catch Orders ensure the starting Pokemon are not too strong, and that your Rival has a Pokemon that can present a challenge throughout the game.  Randomizer settings make opposing trainers stronger and ensure that important fights are suitably challenging.  The Gen 5 experience system is implemented to curb overleveling in the early phases when available Pokemon are limited.  There are no randomizations applied to individual Pokemon beyond the TMs and HMs they can learn.
 
-# Catch Order Rules
+# Random Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
 ## Starter Pokemon Rules
