@@ -1,6 +1,6 @@
 This is a variant of the Standard Rule Set that implements Pokemon ability and move set randomization.  This changes the balance of the game significantly and renders some prior knowledge useless.
 
-# Catch Order Rules
+# Random Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
 ## Starter Pokemon Rules
