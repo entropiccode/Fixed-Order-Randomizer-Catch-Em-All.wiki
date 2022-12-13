@@ -14,7 +14,8 @@
 # Expert Rule Sets
 * [Full Random Rule Set][fullrandom]
 * [Hard Mode Rule Set][hardmode]
-* [Hard Mode Doubles Rule Set][harddoubles]
+  * [Hard Mode Plus Rule Set][hardplus]
+  * [Hard Mode Doubles Rule Set][harddoubles]
 * [Professor Oak Rule Set][profoak]
 * [Permadeath Rule Set (Nuzlocke-like)][nuzlocke]
 * [Kaizo Rule Set][kaizo]
@@ -33,6 +34,7 @@
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
 [hardmode]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Rule-Set
+[hardplus]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Plus-Rule-Set
 [harddoubles]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Hard-Mode-Doubles-Rule-Set
 [profoak]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Professor-Oak-Rule-Set
 [nuzlocke]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Perma-Death-Rule-Set-(Nuzlocke-like)
