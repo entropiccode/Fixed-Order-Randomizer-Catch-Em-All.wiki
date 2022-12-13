@@ -7,7 +7,7 @@ If you're a fan of Nuzlockes, this is the Rule Set for you.  This Rule Set utili
 - If a Pokemon faints, it is considered dead and must be released.
   - Fainted Pokemon may be placed into Pokemon Storage permanently instead of being released.
 - Each individual Pokemon may only be obtained once.  Duplicates of an obtained Pokemon must be released immediately after acquisition.
-  - This rule applies to individual Pokemon.  You may still acquire pre-evolutions or evolutions of Pokemon you have obtained, but only one of them.
+  - You may still acquire pre-evolutions or evolutions of Pokemon you have obtained as they are different Pokemon, but only one of them.
 - Legendary Pokemon cannot be used in battle.
 
 # Random Catch Order Rules
