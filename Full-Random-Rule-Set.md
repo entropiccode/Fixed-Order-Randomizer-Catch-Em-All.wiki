@@ -2,9 +2,9 @@ This Rule Set expands on the Standard Plus Rule Set.  All possible randomization
 
 > Please note that any playthrough utilizing this rule set will likely feel unfair and unfun.
 
-# Catch Order Rules
+# Random Catch Order Rules
 - No additional changes.
-  > Given the scope of randomization, the Catch Order rules outlined in the Standard and Random Standard Rule Sets do not apply.
+  > Given the scope of randomization, the Random Catch Order rules outlined in the Standard and Random Standard Rule Sets do not apply.
 
 ## Randomizer Settings
 Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
