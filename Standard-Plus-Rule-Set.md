@@ -1,4 +1,4 @@
-This is a variant of the Standard Rule Set that implements Pokemon ability and moveset randomization.  This changes the balance of the game significantly, as formerly weak pokemon may get access to very powerful moves, and Pokemon previously held back by their abilities can be unleashed.
+This is a variant of the Standard Rule Set that implements Pokemon ability and move set randomization.  This changes the balance of the game significantly and renders some prior knowledge useless.
 
 # Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
