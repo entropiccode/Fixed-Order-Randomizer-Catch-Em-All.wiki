@@ -76,6 +76,8 @@ Not all settings are available for all games. If a listed setting is not availab
 - Special Shops are set to "Random".
 - "Ban Bad Items" is enabled.
 - "Ban Regular Shop Items" is enabled.
+- "Ban Overpowered Shop Items" is enabled.
+- "Balance Shop Item Prices" is enabled.
 - "Guarantee Evolution Items" is enabled.
 - "Guarantee X Items" is enabled.
 #### Pickup Items
