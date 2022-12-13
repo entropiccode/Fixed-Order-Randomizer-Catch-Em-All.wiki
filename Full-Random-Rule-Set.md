@@ -1,18 +1,9 @@
-This Rule Set further expands on the "Random Standard" rule set.  All possible randomizations are enabled here rendering all prior knowledge of the game obsolete.
+This Rule Set expands on the Standard Plus Rule Set.  All possible randomizations are enabled here rendering all prior knowledge of the game obsolete.
 
 > Please note that any playthrough utilizing this rule set will likely feel unfair and unfun.
 
-# Objectives
-No changes or additions to the Basic Rule Set
-
-# Rules
-All rules present in the Basic Rule Set apply to this rule set as well, except where otherwise stated.
-
-## Game Options
-- Battle Style must be "Set".
-
-## Catch Order Rules
-- No changes or additions to the Basic Rule Set.
+# Catch Order Rules
+- No additional changes.
   > Given the scope of randomization, the Catch Order rules outlined in the Standard and Random Standard Rule Sets do not apply.
 
 ## Randomizer Settings
