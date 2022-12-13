@@ -9,6 +9,7 @@
 # Rule Sets
 * [Standard Rule Set][standardrules]
   * [Standard Plus Rule Set][randomstandard]
+  * [Standard Doubles Rule Set][standarddoubles]
 * [Beginner Rule Set][basicrules]
 
 # Expert Rule Sets
@@ -29,6 +30,7 @@
 
 [standardrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Rule-Set
 [randomstandard]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Plus-Rule-Set
+[standarddoubles]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Standard-Doubles-Rule-Set
 [basicrules]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Beginner-Rule-Set
 
 [fullrandom]: https://github.com/entropiccode/Fixed-Order-Randomizer-Catch-Em-All/wiki/Full-Random-Rule-Set
