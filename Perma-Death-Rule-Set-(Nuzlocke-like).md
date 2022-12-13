@@ -1,29 +1,16 @@
-This is ruleset is intended to be significantly more challenging than the Standard Rule Set without adding any permadeath rules.
-
-Random Catch Order restrictions are tightened, requiring all Legendary pokemon be moved to the end of the Catch Order and further restricting how strong your Starter can be.  Randomizer rules are updated to give all trainers 6 Pokemon and ensure that all of them use held items appropriately.  The Minimum Catch Rate of wild Pokemon is lowered making Pokemon harder to catch compared to Standard Rule Sets.  TMs and Move Tutors no longer have guaranteed compatibility following randomization, nor are a set number of good damaging moves guaranteed, further restricting the options available.  Item Randomization is tweaked to add "bad" items back to the randomization pool, making better items rarer across the board.
-
-# Objectives
-The "Final Boss" objectives have been modified or completely changed in select games.  The original objective and new objectives are listed below.
-
-#### Diamond / Pearl
-**OLD:** Defeat the Elite 4 and Champion Cynthia  
-**NEW:** Defeat Barry in the Fight Area during the weekend after returning the Magma Stone to Stark Mountain and entering the Hall of Fame 20 times.
-#### Platinum
-**OLD:** Defeat the Elite 4 Rematch and Champion Cynthia Rematch.  
-**NEW:** Defeat the Elite 4 Rematch and Champion Cynthia Rematch, and then Defeat Barry in the Fight Area during the weekend after completing the Stark Mountain events and entering the Hall of Fame 20 times.
-#### Black / White
-**OLD:** Defeat the Elite 4 Rematch and Champion Alder.  
-**NEW:** Defeat the Elite 4 Rematch and Champion Alder, and then Defeat Cynthia in Undella Town during Spring and Summer, and GameFreak Morimoto in Castelia City.
-#### Black 2 / White 2
-**OLD:** Defeat the Elite 4 Rematch and Champion Iris Rematch.  
-**NEW:** Defeat the Elite 4 Rematch and Champion Iris Rematch, and then Defeat Cynthia in Undella Town during Spring and Summer, Colress on the Plasma Frigate after defeating Team Plasma, and both Game Freak Nishino and Game Freak Morimoto in Castelia City.
+If you're a fan of Nuzlockes, this is the Rule Set for you.  This Rule Set utilizes "Perma Death" gameplay rules and while the "one pokemon per area" rule from the Nuzlocke challenge is not compatible with the nature of this challenge, the limited nature of the Catch Order paired with a new duplicate Pokemon rule helps fill that hole.
 
 # Gameplay Rules
-- Non-pokeball items may not be used in battle.
+- If the challenge is failed at any point, it must be started over.  You may not restart from a prior save.
+- A Black Out/White Out is considered a challenge failure.
+- All Pokemon must be nicknamed for the sake of forming emotional bonds.
+- If a Pokemon faints, it is considered dead and must be released.
+  - Fainted Pokemon may be placed into Pokemon Storage permanently instead of being released.
+- Each Pokemon may only be obtained once.  Duplicates of an obtained Pokemon must be released immediately after acquisition.
+  - This rule applies to individual Pokemon.  You may still acquire pre-evolutions or evolutions of Pokemon you have obtained, but only one of them.
+- Legendary Pokemon cannot be used in battle.
 
 # Random Catch Order Rules
-- All Legendary Pokemon must be moved to the end of the Catch Order.
-
 ## Starter Pokemon Rules
 The following rules only apply to the first Pokemon in the Catch Order, your Starter Pokemon.
 - Cannot be Dragon or Steel type.
@@ -36,7 +23,7 @@ The following rules only apply to the first Pokemon in the Catch Order, your Sta
 The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
 - BST cannot be lower than your Starter Pokemon.
 - Must be a Pokemon that resists damage matching your Starter's type.
-  - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
+  - If your Starter is a dual type, it must resist damage from one of your Starter's types and must take neutral damage from the other type if resistance is not reasonable or possible.
 
 # Randomizer Settings
 Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
@@ -54,6 +41,7 @@ Not all settings are available for all games. If a listed setting is not availab
 - "Percentage Level Modifier" is enabled and set to 50.
 #### In-Game Trades
 - In-Game Trades is set to "Randomize both Requested & Given Pokemon".
+- "Randomize Nicknames" is enabled.
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
 ### Foe Pokemon
