@@ -6,17 +6,17 @@ Random Catch Order restrictions are tightened, requiring all Legendary pokemon b
 The "Final Boss" objectives have been modified or completely changed in select games.  The original objective and new objectives are listed below.
 
 ### Diamond / Pearl
-OLD: Defeat the Elite 4 and Champion Cynthia  
-NEW: Defeat Barry in the Fight Area during the weekend after returning the Magma Stone to Stark Mountain and entering the Hall of Fame 20 times.
+**OLD:** Defeat the Elite 4 and Champion Cynthia  
+**NEW:** Defeat Barry in the Fight Area during the weekend after returning the Magma Stone to Stark Mountain and entering the Hall of Fame 20 times.
 ### Platinum
-OLD: Defeat the Elite 4 Rematch and Champion Cynthia Rematch.  
-NEW: Defeat the Elite 4 Rematch and Champion Cynthia Rematch, and then Defeat Barry in the Fight Area during the weekend after completing the Stark Mountain events and entering the Hall of Fame 20 times.
+**OLD:** Defeat the Elite 4 Rematch and Champion Cynthia Rematch.  
+**NEW:** Defeat the Elite 4 Rematch and Champion Cynthia Rematch, and then Defeat Barry in the Fight Area during the weekend after completing the Stark Mountain events and entering the Hall of Fame 20 times.
 ### Black / White
-OLD: Defeat the Elite 4 Rematch and Champion Alder.  
-NEW: Defeat the Elite 4 Rematch and Champion Alder, and then Defeat Cynthia in Undella Town during Spring and Summer, and GameFreak Morimoto in Castelia City.
+**OLD:** Defeat the Elite 4 Rematch and Champion Alder.  
+**NEW:** Defeat the Elite 4 Rematch and Champion Alder, and then Defeat Cynthia in Undella Town during Spring and Summer, and GameFreak Morimoto in Castelia City.
 ### Black 2 / White 2
-OLD: Defeat the Elite 4 Rematch and Champion Iris Rematch.  
-NEW: Defeat the Elite 4 Rematch and Champion Iris Rematch, and then Defeat Cynthia in Undella Town during Spring and Summer, Colress on the Plasma Frigate after defeating Team Plasma, and both Game Freak Nishino and Game Freak Morimoto in Castelia City.
+**OLD:** Defeat the Elite 4 Rematch and Champion Iris Rematch.  
+**NEW:** Defeat the Elite 4 Rematch and Champion Iris Rematch, and then Defeat Cynthia in Undella Town during Spring and Summer, Colress on the Plasma Frigate after defeating Team Plasma, and both Game Freak Nishino and Game Freak Morimoto in Castelia City.
 
 # Random Catch Order Rules
 - All Legendary Pokemon must be moved to the end of the Catch Order.
