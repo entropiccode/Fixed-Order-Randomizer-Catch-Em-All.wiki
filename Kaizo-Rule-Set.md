@@ -31,7 +31,7 @@ The "Final Boss" objectives have been modified or completely changed in select g
   - PP Up/PP Max may be used outside of battle.  
 - You may not use X Items in battle.
 - You may not use Flute items.
-  - Poke Flute may be used outside of combat in Generation 1 only to wake the two sleeping Snorlax in order to battle them.
+  - Poke Flute may be used outside of combat in Generation 1 and FireRed/LeafGreen only to wake the two sleeping Snorlax in order to battle them.
 - You may not battle Wild Pokemon for experience.  You must catch it or run away.
 - Your Pokemon cannot use healing moves of any kind (except when used via Metronome).
 - Your Pokemon may not use Spore or Assist (except when used via Metronome).
