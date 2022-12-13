@@ -2,6 +2,22 @@ This is ruleset is intended to be significantly more challenging than the Standa
 
 Random Catch Order restrictions are tightened, requiring all Legendary pokemon be moved to the end of the Catch Order and further restricting how strong your Starter can be.  Randomizer rules are updated to give all trainers 6 Pokemon and ensure that all of them use held items appropriately.  The Minimum Catch Rate of wild Pokemon is lowered making Pokemon harder to catch compared to Standard Rule Sets.  TMs and Move Tutors no longer have guaranteed compatibility following randomization, nor are a set number of good damaging moves guaranteed, further restricting the options available.  Item Randomization is tweaked to add "bad" items back to the randomization pool, making better items rarer across the board.
 
+# Objectives
+The "Final Boss" objectives have been modified or completely changed in select games.  The original objective and new objectives are listed below.
+
+### Diamond / Pearl
+OLD: Defeat the Elite 4 and Champion Cynthia
+NEW: Defeat Barry in the Fight Area during the weekend after returning the Magma Stone to Stark Mountain and entering the Hall of Fame 20 times.
+### Platinum
+OLD: Defeat the Elite 4 Rematch and Champion Cynthia Rematch.
+NEW: Defeat the Elite 4 Rematch and Champion Cynthia Rematch, and then Defeat Barry in the Fight Area during the weekend after completing the Stark Mountain events and entering the Hall of Fame 20 times.
+### Black / White
+OLD: Defeat the Elite 4 Rematch and Champion Alder.
+NEW: Defeat the Elite 4 Rematch and Champion Alder, and then Defeat Cynthia in Undella Town during Spring and Summer, and GameFreak Morimoto in Castelia City.
+### Black 2 / White 2
+OLD: Defeat the Elite 4 Rematch and Champion Iris Rematch.
+NEW: Defeat the Elite 4 Rematch and Champion Iris Rematch, and then Defeat Cynthia in Undella Town during Spring and Summer, Colress on the Plasma Frigate after defeating Team Plasma, and both Game Freak Nishino and Game Freak Morimoto in Castelia City.
+
 # Random Catch Order Rules
 - All Legendary Pokemon must be moved to the end of the Catch Order.
 
