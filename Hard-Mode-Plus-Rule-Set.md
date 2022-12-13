@@ -1,6 +1,4 @@
-This is ruleset is intended to be significantly more challenging than the Standard Rule Set without adding any permadeath rules.
-
-Random Catch Order restrictions are tightened, requiring all Legendary pokemon be moved to the end of the Catch Order and further restricting how strong your Starter can be.  Randomizer rules are updated to give all trainers 6 Pokemon and ensure that all of them use held items appropriately.  The Minimum Catch Rate of wild Pokemon is lowered making Pokemon harder to catch compared to Standard Rule Sets.  TMs and Move Tutors no longer have guaranteed compatibility following randomization, nor are a set number of good damaging moves guaranteed, further restricting the options available.  Item Randomization is tweaked to add "bad" items back to the randomization pool, making better items rarer across the board.
+Like the Standard Plus Rule Set, this is the Hard Mode Rule Set with added Randomization for Pokemon move sets and abilities, but with the BST of each pokemon also being shuffled randomly.
 
 # Objectives
 The "Final Boss" objectives have been modified or completely changed in select games.  The original objective and new objectives are listed below.
@@ -41,6 +39,14 @@ The following rules only apply to the second Pokemon in the Catch Order, your Ri
 # Randomizer Settings
 Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
 ### Pokemon Traits
+#### Pokemon Base Statistics
+- Pokemon Base Statistics are set to "Shuffle".
+- "Follow Evolutions" is enabled.
+#### Pokemon Abilities
+- Pokemon Abilities is set to "random"
+- "Allow Wonder Guard" is enabled.
+- "Combine Duplicate abilities" is enabled.
+- "Negative Abilities" and "Bad Abilities" are enabled in the "Ban..." section.
 #### Pokemon Evolutions
 - “Change Impossible Evos” is enabled.
 - “Remove Time-Based Evolutions” is enabled.
@@ -56,6 +62,10 @@ Not all settings are available for all games. If a listed setting is not availab
 - In-Game Trades is set to "Randomize both Requested & Given Pokemon".
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
+### Moves & Movesets
+#### Pokemon Movesets
+- Pokemon Movesets is set to "Random (completely)".
+- "Guaranteed Level 1 Moves" is set to 4.
 ### Foe Pokemon
 #### Trainer Pokemon
 - Trainer Pokemon is set to "Random (even distribution)".
