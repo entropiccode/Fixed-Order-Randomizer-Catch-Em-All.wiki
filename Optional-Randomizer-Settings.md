@@ -1,4 +1,5 @@
-The Randomizer contains many settings to change the game being played, and not all of them involve randomization.  Below, I will review settings that have no impact on any of the provided Rule Sets, so feel free to enable them as you see fit.  If you use the provided settings file for any given Rule Set, some of these settings may already be enabled.
+The Randomizer contains many settings to change the game being played, and not all of them involve randomization.  Below, I will review settings that have no impact on any of the provided Rule Sets, so feel free to enable them as you see fit.  
+If you use the provided settings file for any given Rule Set, some of these settings may already be enabled.
 
 > Note that not all of these options will be available in every generation.
 
