@@ -118,8 +118,6 @@ Not all settings are available for all games. If a listed setting is not availab
 #### TMs & HMs
 - TM/HM Moves are set to "Random".
 - TM/HM Compatibility is set to "Random (completely)".
-- "Full HM Compatibility" is enabled.
-  > Failure to enable this can softlock progression depending on the randomization seed.
 ### Items
 #### Field Items
 - Field Items are set to "Random (even distribution)".
