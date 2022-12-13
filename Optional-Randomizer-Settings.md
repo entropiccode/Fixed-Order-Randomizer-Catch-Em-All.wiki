@@ -1,4 +1,4 @@
-The Randomizer contains many settings to change the game being played, and not all of them involve randomization.  Below, I will review settings that have no impact on any of the provided Rule Sets, so feel free to enable them as you see fit.
+The Randomizer contains many settings to change the game being played, and not all of them involve randomization.  Below, I will review settings that have no impact on any of the provided Rule Sets, so feel free to enable them as you see fit.  If you use the provided settings file for any given Rule Set, some of these settings may already be enabled.
 
 > Note that not all of these options will be available in every generation.
 
@@ -6,7 +6,7 @@ The Randomizer contains many settings to change the game being played, and not a
 ### Static Pokemon
 - "**Fix Music**" -- This ensures that if a static encounter has special music, that music will play regardless of the Pokemon the encounter has been randomized into.  In Gen 4/5, if a Pokemon has special music assigned to it, that music will always play when battling that Pokemon, even in a wild encounter.
 ### In-Game Trades
-- "**Randomize Nicknames**" -- Cosmetic setting.  Randomizes the nicknames of the Pokemon acquired from In-Game Trades.
+- "**Randomize Nicknames**" -- Cosmetic setting.  Randomizes the nicknames of the Pokemon acquired from In-Game Trades.  The Permadeath and Kaizo Rule Sets enable this setting.
 - "**Randomize OTs**" -- Cosmetic setting.  Randomizes the Original Trainer name shown in the Pokemon Summary screen of Pokemon acquired from In-Game Trades.
 
 # Foe Pokemon
