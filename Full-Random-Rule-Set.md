@@ -6,8 +6,8 @@ This Rule Set expands on the Standard Plus Rule Set.  All possible randomization
 - No additional changes.
   > Given the scope of randomization, the Random Catch Order rules outlined in the Standard and Random Standard Rule Sets do not apply.
 
-## Randomizer Settings
-Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
+# Randomizer Settings
+Not all settings are available for all games. If a listed setting is not available for the game being played, it can be ignored.
 ### Pokemon Traits
 #### Pokemon Base Statistics
 - Pokemon Base Statistics are set to "Random".
@@ -22,13 +22,18 @@ Not all settings are available for all games.  If a listed setting is not availa
 - Pokemon Evolutions are set to "Random".
 - "Force Change" is enabled.
 - "Allow Alternate Formes" is enabled.
+- “Change Impossible Evos” is enabled.
+- “Remove Time-Based Evolutions” is enabled.
 ### Starters, Statics & Trades
 #### Starter Pokemon
+- The three starting Pokemon is set to the first three Pokemon in the Catch Order.  Configure the starters from left to right to ensure your Rival chooses the correct starter.
 - "Randomize Starter Held Items" and "Ban Bad Items" are enabled.
 #### Static Pokemon
+- Static Pokemon is set to "Random (completely)".
 - "Allow Alternate Formes" is enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 #### In-Game Trades
+- In-Game Trades is set to "Randomize both Requested & Given Pokemon".
 - "Randomize IVs" is enabled.
 - "Randomize Items" is enabled.
 ### Moves & Movesets
@@ -43,18 +48,24 @@ Not all settings are available for all games.  If a listed setting is not availa
 - "Guaranteed Level 1 Moves" is set to 4.
 ### Foe Pokemon
 #### Trainer Pokemon
+- Trainer Pokemon is set to "Random (even distribution)".
 - "Boss Trainers", "Important Trainers", and "Sensible Items" are checked under "Add Held Items to..."
+- "Rival carries starter through game" is enabled.
 - "Allow Alternate Formes" is enabled.
 - "Force Fully Evolved at Level" is enabled and set to 50.
 - "Percentage Level Modifier" is enabled and set to 50.
 - "Pokemon League Has Unique Pokemon" is enabled and set to 2.
 ### Wild Pokemon
+- Wild Pokemon is set to "Area 1-to-1 Mapping", with the Additional Rule set to "Catch Em All Mode".
+- "Set Minimum Catch Rate" is enabled and set to 4.
 - "Randomize Held Items" and "Ban Bad Items" are enabled.
 - "Percentage Level Modifier" is enabled and set to 50.
 ### TM/HMs & Tutors
 #### TMs & HMs
 - TM/HM Moves are set to "Random".
 - TM/HM Compatibility is set to "Full Compatibility".
+- "Full HM Compatibility" is enabled.
+  > Failure to enable this can softlock progression depending on the randomization seed.
 #### Move Tutors
 - Move Tutor Moves are set to "Random".
 - Move Tutor Compatibility is set to "Full Compatibility".
@@ -66,18 +77,16 @@ Not all settings are available for all games.  If a listed setting is not availa
 - Special Shops are set to "Random".
 - "Ban Bad Items" is enabled.
 - "Ban Regular Shop Items" is enabled.
+- "Ban Overpowered Shop Items" is enabled.
+- "Balance Shop Item Prices" is enabled.
 - "Guarantee Evolution Items" is enabled.
 - "Guarantee X Items" is enabled.
 #### Pickup Items
 - Pickup Items is set to "Random".
 - "Ban Bad Items" is enabled.
 ### Misc. Tweaks
-These are game specific, so please refer to the sections corresponding to the game being played.
-#### Gen 1 (RG/B/Y)
 - "B/W Exp Patch" is enabled.
+- "Give National Dex at Start" is enabled.
 - "Nerf X Accuracy" is enabled.
-- ""Fix" Crit Rate" is enabled.
-#### Gen 2 (GS/C), Gen 3 (RS/E/FRLG), Gen 4 (DP/Pt/HGSS)
-- "B/W Exp Patch" is enabled.
-#### B2/W2
+- "Fix" Crit Rate" is enabled.
 - "Force Challenge Mode" is enabled.
