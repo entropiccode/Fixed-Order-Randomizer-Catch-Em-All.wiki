@@ -18,6 +18,9 @@ The "Final Boss" objectives have been modified or completely changed in select g
 **OLD:** Defeat the Elite 4 Rematch and Champion Iris Rematch.  
 **NEW:** Defeat the Elite 4 Rematch and Champion Iris Rematch, and then Defeat Cynthia in Undella Town during Spring and Summer, Colress on the Plasma Frigate after defeating Team Plasma, and both Game Freak Nishino and Game Freak Morimoto in Castelia City.
 
+# Gameplay Rules
+- Non-pokeball items may not be used in battle.
+
 # Random Catch Order Rules
 - All Legendary Pokemon must be moved to the end of the Catch Order.
 
