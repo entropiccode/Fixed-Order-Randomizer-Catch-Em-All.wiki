@@ -1,32 +1,23 @@
-This is the Standard Rule Set variant that incorporates more randomization than just Wild and Trainer Pokemon, but still retains enough unchanged that knowledge of a given generation is still useful.  The complete Standard Rule Set is replicated here so that it does not need to be referenced.
+This is a variant of the Standard Rule Set that implements Pokemon ability and moveset randomization.  This changes the balance of the game significantly, as formerly weak pokemon may get access to very powerful moves, and Pokemon previously held back by their abilities can be unleashed.
 
-# Objectives
-No changes or additions to the Basic Rule Set
-
-# Rules
-All rules present in the Basic Rule Set apply to this rule set as well, except where otherwise stated.
-
-## Game Options
-- Battle Style must be "Set".
-
-## Catch Order Rules
+# Catch Order Rules
 - No Legendary Pokemon within the first 10 places.
 
-### Starter Pokemon Rules
+## Starter Pokemon Rules
 The following rules only apply to the first Pokemon in the Catch Order, your Starter Pokemon.
 - Base Stat Total (BST) cannot exceed 500.
 - No offensive base stat greater than or equal to 100.
   - Gen 1 offensive stats are Attack, Special, and Speed.
   - Gen 2 on-wards offensive stats are Attack, Special Attack, and Speed.
 
-### Rival Starter Pokemon Rules
+## Rival Starter Pokemon Rules
 The following rules only apply to the second Pokemon in the Catch Order, your Rival's Starter Pokemon.
 - If BST is lower than your Starter Pokemon, it must not be more than 10% lower.
 - BST cannot exceed 599.
 - Must be a Pokemon that resists damage matching your Starter's type.
   - If your Starter is a dual type, it must resist damage from one of your Starter's type and must take neutral damage from the other type if resistance is not reasonable or possible.
 
-## Randomizer Settings
+# Randomizer Settings
 Not all settings are available for all games.  If a listed setting is not available for the game being played, it can be ignored.
 ### Pokemon Traits
 #### Pokemon Abilities
