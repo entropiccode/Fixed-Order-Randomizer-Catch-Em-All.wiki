@@ -6,7 +6,7 @@ If you're a fan of Nuzlockes, this is the Rule Set for you.  This Rule Set utili
 - All Pokemon must be nicknamed for the sake of forming emotional bonds.
 - If a Pokemon faints, it is considered dead and must be released.
   - Fainted Pokemon may be placed into Pokemon Storage permanently instead of being released.
-- Each individual Pokemon may only be obtained once.  Duplicates of an obtained Pokemon must be released immediately after acquisition.
+- Each individual Pokemon may only be obtained once.  Additional copies of an obtained Pokemon must be released immediately after acquisition, even if the original Pokemon has been evolved or released.
   - You may still acquire pre-evolutions or evolutions of Pokemon you have obtained as they are different Pokemon, but only one of them.
 - Legendary Pokemon cannot be used in battle.
 
